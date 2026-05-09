@@ -1,0 +1,6 @@
+# Single Page Application (SPA) routing - redirect all routes to index.html
+/* /index.html 200
+
+# Optional: Custom redirects for clean URLs (handled by React Router)
+/tic-tac-toe /index.html 200
+/2048 /index.html 200

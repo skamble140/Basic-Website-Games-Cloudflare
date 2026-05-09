@@ -1,0 +1,113 @@
+# ============================================
+# .gitignore for Basic Website Games Project
+# ============================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.out/
+.next/
+.nuxt/
+
+# TypeScript build info
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+tsconfig.node.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# Vercel
+.vercel/
+
+# Package manager lock files
+# NOTE: Uncomment if you want to keep package-lock.json
+# package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Temporary files
+tmp/
+temp/
+
+# Vite cache
+.cache/
+
+# ESLint cache
+.eslintcache
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# dotenv environment variable files
+.env*.local
+
+# Vercel deployment cache
+.vercel
+
+# TypeScript output (if generated) - be more specific to avoid excluding config files
+# Exclude compiled JavaScript files in specific directories
+src/**/*.js
+src/**/*.js.map
+src/**/*.d.ts
+
+# ============================================
+# PROJECT-SPECIFIC EXCLUSIONS
+# ============================================
+
+# Plans folder (private documentation)
+plans/
+
+# Backup files
+*.backup
+postcss.config.js.backup
+
+# Development notes
+*.todo
+*.notes
+*.draft
+
+# Personal configuration
+personal-config.*
+.local-config.*
